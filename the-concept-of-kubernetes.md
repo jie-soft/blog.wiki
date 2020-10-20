@@ -4,3 +4,16 @@ pods:
 kubernetes node:
      A node is a host system, whether physical or virtual, with a container runtime and its dependencies (i.e. docker mostly) and several 
      kubernetes system components, that is connected to a network that allows it to reach other nodes in the cluster
+Underlay network：
+     Underlay network is closer to the physical layer. It includes switches, routers, VLANs and so on. It is the basis on which overlay 
+     networks are built. It tends to be less scalable due to technical limitations. However, since it’s closer to the actual hardware, it is 
+     slightly faster than an overlay.
+Overlay network：
+    Overlay network refers to the virtual network layer. In this type, you’ll hear terms like veth (virtual eth or virtual network interface), 
+    and VxLAN. It is designed to be highly scalable than the underlying network. For example, while VLANs in the underlying network support 
+    only 4096 identifiers, VxLAN can reach up to 16 million ones.
+Container Network Interface：
+    A CNI is simply a link between the container runtime (like Docker or rkt) and the network plugin. The network plugin is nothing but the 
+    executable that handles the actual connection of the container to or from the network, according to a set of rules defined by the CNI. So, 
+    to put it simply, a CNI is a set of rules and Go libraries that aid in container/network-plugin integration.
+
