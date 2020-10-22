@@ -19,5 +19,9 @@
 ## network plugin
    Every network plugin has a different approach for how a Pod IP address is assigned (IPAM), how iptables rules and cross-node networking are 
    configured, and how routing information is exchanged between the nodes.
+   and A CNI plug-in is responsible for allocating network interfaces to the newly created containers. Kubernetes first creates a container 
+   without a network interface and then calls a CNI plug-in. The plug-in configures container networking and returns information about 
+   allocated network interfaces, IP addresses, etc. The parameters that Kubernetes sends to a CNI plugin, as well as the structure of the 
+   response must satisfy the CNI specification, but the plug-in itself may do whatever it needs to do its job.
 
 
