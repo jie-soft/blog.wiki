@@ -45,4 +45,4 @@ To better understand the difference between a bridge and a switch, consider the 
 Because the bridge has only two ports, we need to use hubs in order to connect all computers together. Only two collision domains are created. If Host A wants to send a frame to Host C, all computers on the network will receive the frame, since hubs forward the frames out all ports.
 
 Now consider what happens if we replace the bridge with a switch. Since the switch has plenty of ports, no hubs are necessary. Each port is a separate collision domain and four collision domains are created. If Host A wants to send a frame to Host C, the switch will forward the frame only to Host C. Other hosts on the network will not receive the frame:
-https://geek-university.com/wp-content/images/ccna/network_switch.jpg
+![](https://geek-university.com/wp-content/images/ccna/network_switch.jpg)
