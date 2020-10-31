@@ -23,5 +23,5 @@
    without a network interface and then calls a CNI plug-in. The plug-in configures container networking and returns information about 
    allocated network interfaces, IP addresses, etc. The parameters that Kubernetes sends to a CNI plugin, as well as the structure of the 
    response must satisfy the CNI specification, but the plug-in itself may do whatever it needs to do its job.
-
-
+## IP forwarding
+ the ability for an operating system to accept incoming network packets on one interface, recognize that it is not meant for the system itself, but that it should be passed on to another network, and then forwards it accordingly. This is what you need when you have for example a system setup that is sitting between two different networks and needs to pass traffic between them. On pretty much any Linux system, barring a few exceptions, this can be accomplished by editing the /etc/sysctl.conf file and adding or uncommenting a specific line.
